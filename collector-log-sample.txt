@@ -1,0 +1,30 @@
+ResourceLog #0
+Resource SchemaURL: 
+Resource attributes:
+     -> k8s.container.restart_count: Str(0)
+     -> k8s.namespace.name: Str(default)
+     -> k8s.pod.name: Str(hello-58c79d88f9-tvqv8)
+     -> k8s.pod.uid: Str(f4b432c2-aaea-4aca-a2be-b3986cf77ce2)
+     -> k8s.container.name: Str(nginx)
+     -> service.namespace: Str(default)
+     -> k8s.replicaset.uid: Str(12b749b9-88ad-444e-ab09-569819a448ea)
+     -> k8s.cluster.uid: Str(d7a3e38b-0124-47eb-9d37-150a87d8843c)
+     -> service.name: Str(hello)
+     -> k8s.pod.start_time: Str(2026-12-13T16:48:06Z)
+     -> k8s.replicaset.name: Str(hello-58c79d88f9)
+     -> k8s.deployment.name: Str(hello)
+     -> k8s.node.name: Str(node01)
+     -> container.image.name: Str(nginx)
+     -> container.image.tags: Slice(["stable"])
+     -> service.instance.id: Str(default.hello-58c79d88f9-tvqv8.nginx)
+     -> service.version: Str(stable)
+     -> container.id: Str(7f2aece7b4ed99fdee2a56f879d795a38811ea6858ea671b6c6687e3c69cb3f3)
+ScopeLogs #0
+ScopeLogs SchemaURL: 
+InstrumentationScope github.com/open-telemetry/opentelemetry-collector-contrib/receiver/filelogreceiver 0.166.0
+LogRecord #0
+ObservedTimestamp: 2026-12-13 17:18:17.148671751 +0000 UTC
+Timestamp: 2026-12-13 17:18:16.985637346 +0000 UTC
+SeverityText: 
+SeverityNumber: Unspecified(0)
+Body: Str(127.0.0.1 - - [13/Dec/2026:17:18:16 +0000] "GET / HTTP/1.1" 200 896 "-" "curl/8.5.0" "-")
